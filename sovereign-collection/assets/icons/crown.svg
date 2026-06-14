@@ -1,0 +1,11 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+
+  <circle cx="60" cy="60" r="55" stroke="#C7A76C" stroke-width="1.5" fill="none"></circle>
+
+  <path d="M35 48L45 28L60 42L75 28L85 48" stroke="#C7A76C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <text x="60" y="82" text-anchor="middle" fill="#C7A76C" font-size="28" font-family="Cormorant Garamond" letter-spacing="4">
+      SC
+  </text>
+
+</svg>
